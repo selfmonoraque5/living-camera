@@ -58,7 +58,7 @@ settings files aren't read.
 
 ## Install
 
-Made for Horizon **Nightly 2026-11-19 · f00125f**.
+Made for Horizon **Nightly 2026-12-20 · c666da0**.
 It uses only the mod API, so the launcher also builds it on later Horizon builds where nothing it uses
 changed.
 
